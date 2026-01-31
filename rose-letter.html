@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rose Day 🌹</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#fff7f2,#fff1f4);
+  font-family:'Montserrat',sans-serif;
+}
+
+.card{
+  background:#fff;
+  border-radius:36px;
+  padding:70px 50px;
+  max-width:560px;
+  width:90%;
+  box-shadow:0 30px 80px rgba(0,0,0,.12);
+  text-align:center;
+}
+
+/* letter text */
+.letter{
+  font-family:'Playfair Display',serif;
+  font-size:1.25rem;
+  line-height:1.9;
+  color:#4a2b33;
+  margin-bottom:40px;
+}
+
+/* shinchan */
+.shinchan{
+  opacity:0;
+  transform:translateY(18px);
+  transition:1.2s ease;
+}
+
+.shinchan img{
+  width:220px;
+  margin-bottom:16px;
+}
+
+.final{
+  font-family:'Playfair Display',serif;
+  font-size:1.35rem;
+  color:#5a2a33;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <!-- PART 1 -->
+  <div class="letter">
+    My love,<br><br>
+
+    I don’t always say the right things at the right time.<br>
+    But when I think of you,<br>
+    everything feels a little steadier,<br>
+    a little warmer.<br><br>
+
+    You don’t try to be special —<br>
+    you simply are.
+  </div>
+
+  <!-- PART 2 -->
+  <div class="shinchan" id="reveal">
+    <img src="Shinchan flower.jpg" alt="Shinchan with flowers">
+    <div class="final">
+      And if a rose can carry a feeling,<br>
+      let it carry this one —<br>
+      <em>you have my heart, gently and completely.</em> 🌹
+    </div>
+  </div>
+
+</div>
+
+<script>
+setTimeout(()=>{
+  document.getElementById("reveal").style.opacity="1";
+  document.getElementById("reveal").style.transform="translateY(0)";
+},800);
+</script>
+
+</body>
+</html>
